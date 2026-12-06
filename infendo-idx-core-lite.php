@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Infendo IDX & MLS Core Lite
  * Description: Render live MLS listings natively inside your WordPress DOM with Grid and List views via Bridge Data Output, RESO OData, or SimplyRETS.
- * Version: 1.0.0
+ * Version: 1.0.1
  * Requires at least: 6.6
  * Requires PHP: 8.2
  * Author: Infendo Collective
