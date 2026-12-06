@@ -1,0 +1,20 @@
+/* Standalone fallback styles matching SiteCRM shell when site-studio-updater is absent */
+.wrap.ss-ui { margin: 18px 20px 28px 2px; max-width: 1280px; }
+.wrap.ss-ui .ss-ui-shell { background: #ffffff; border: 1px solid #dfe5dc; border-radius: 14px; overflow: hidden; box-shadow: 0 4px 18px rgba(17, 31, 25, 0.06); }
+.wrap.ss-ui .ss-ui-header { background: #213c30; color: #f8f8f4; padding: 22px 26px; display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
+.wrap.ss-ui .ss-ui-header h1 { color: #ffffff; margin: 4px 0 6px; font-size: 22px; font-weight: 700; line-height: 1.2; padding: 0; }
+.wrap.ss-ui .ss-ui-header p { margin: 0; color: rgba(248, 248, 244, 0.85); font-size: 13px; }
+.wrap.ss-ui .ss-ui-eyebrow { font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; font-weight: 700; color: #a7f3d0; }
+.wrap.ss-ui .ss-ui-body { background: #f8f8f4; padding: 22px 26px; }
+.wrap.ss-ui .ss-ui-kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin-bottom: 18px; }
+.wrap.ss-ui .ss-ui-kpi { background: #ffffff; border: 1px solid #e2e7df; border-radius: 10px; padding: 14px 16px; }
+.wrap.ss-ui .ss-ui-kpi-label { font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em; color: #5b675f; font-weight: 600; }
+.wrap.ss-ui .ss-ui-kpi-val { font-size: 22px; font-weight: 700; color: #1f2d27; margin-top: 4px; }
+.wrap.ss-ui .ss-ui-tabs { display: flex; flex-wrap: wrap; gap: 6px; border-bottom: 1px solid #dfe5dc; padding-bottom: 10px; margin-bottom: 16px; }
+.wrap.ss-ui .ss-ui-tab { display: inline-block; padding: 7px 14px; border-radius: 8px; font-weight: 600; font-size: 13px; text-decoration: none; color: #2d4238; background: #edf1eb; }
+.wrap.ss-ui .ss-ui-tab.is-active { background: #245b43; color: #ffffff; }
+.wrap.ss-ui .ss-ui-card { background: #ffffff; border: 1px solid #e2e7df; border-radius: 12px; padding: 18px 20px; }
+.wrap.ss-ui .ss-ui-badge { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 600; background: #edf1eb; color: #2d4238; }
+.wrap.ss-ui .ss-ui-badge.is-dark { background: rgba(255, 255, 255, 0.14); color: #ffffff; }
+.wrap.ss-ui .button-primary { background: #245b43; border-color: #1c4a36; color: #ffffff; }
+.wrap.ss-ui .button-primary:hover, .wrap.ss-ui .button-primary:focus { background: #1c4a36; border-color: #163a2a; color: #ffffff; }
